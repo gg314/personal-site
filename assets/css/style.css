@@ -205,7 +205,7 @@ h2 {
   padding: 2.0rem 2.0rem 3.0rem 2.0rem;
 }
 
-.section:nth-of-type(odd) {
+.section:nth-of-type(even) {
   background: #f6f8fb;
 }
 
